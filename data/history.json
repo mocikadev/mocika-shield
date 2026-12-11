@@ -305036,7 +305036,3425 @@
           "其他": 0
         }
       }
+    },
+    {
+      "date": "2026-12-11",
+      "collected_at": "2026-12-11T15:54:51.644855Z",
+      "repository": {
+        "available": true,
+        "stars": 139,
+        "forks": 28,
+        "open_issues": 5
+      },
+      "traffic": {
+        "window_days": 14,
+        "available": true,
+        "views": 577,
+        "unique_visitors": 201,
+        "clones": 200,
+        "unique_cloners": 136
+      },
+      "usage": {
+        "available": true,
+        "active_devices_definition": "distinct_installation_per_utc_period",
+        "activity_windows_available": true,
+        "activity_windows": [
+          {
+            "window_days": 7,
+            "start_date": "2026-12-05",
+            "end_date": "2026-12-11",
+            "active_devices": 68
+          },
+          {
+            "window_days": 30,
+            "start_date": "2026-11-12",
+            "end_date": "2026-12-11",
+            "active_devices": 189
+          }
+        ],
+        "active_devices": 22,
+        "latest_complete_date": "2026-12-10",
+        "app_starts": 741,
+        "protect_successes": 207,
+        "protect_failures": 21,
+        "trend": [
+          {
+            "protect_failures": 2,
+            "protect_successes": 10,
+            "usage_date": "2026-11-27",
+            "active_devices": 25,
+            "app_starts": 372,
+            "sign_successes": 17,
+            "date": "2026-11-27"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 8,
+            "usage_date": "2026-11-28",
+            "active_devices": 6,
+            "app_starts": 12,
+            "sign_successes": 17,
+            "date": "2026-11-28"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 11,
+            "usage_date": "2026-11-29",
+            "active_devices": 4,
+            "app_starts": 4,
+            "sign_successes": 17,
+            "date": "2026-11-29"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 23,
+            "usage_date": "2026-11-30",
+            "active_devices": 12,
+            "app_starts": 19,
+            "sign_successes": 24,
+            "date": "2026-11-30"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 11,
+            "usage_date": "2026-12-01",
+            "active_devices": 18,
+            "app_starts": 94,
+            "sign_successes": 10,
+            "date": "2026-12-01"
+          },
+          {
+            "protect_failures": 9,
+            "protect_successes": 11,
+            "usage_date": "2026-12-02",
+            "active_devices": 10,
+            "app_starts": 17,
+            "sign_successes": 24,
+            "date": "2026-12-02"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 17,
+            "usage_date": "2026-12-03",
+            "active_devices": 14,
+            "app_starts": 28,
+            "sign_successes": 18,
+            "date": "2026-12-03"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 18,
+            "usage_date": "2026-12-04",
+            "active_devices": 13,
+            "app_starts": 31,
+            "sign_successes": 19,
+            "date": "2026-12-04"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 8,
+            "usage_date": "2026-12-05",
+            "active_devices": 3,
+            "app_starts": 6,
+            "sign_successes": 7,
+            "date": "2026-12-05"
+          },
+          {
+            "protect_failures": 1,
+            "protect_successes": 7,
+            "usage_date": "2026-12-06",
+            "active_devices": 5,
+            "app_starts": 7,
+            "sign_successes": 7,
+            "date": "2026-12-06"
+          },
+          {
+            "protect_failures": 5,
+            "protect_successes": 10,
+            "usage_date": "2026-12-07",
+            "active_devices": 12,
+            "app_starts": 22,
+            "sign_successes": 9,
+            "date": "2026-12-07"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 28,
+            "usage_date": "2026-12-08",
+            "active_devices": 18,
+            "app_starts": 35,
+            "sign_successes": 27,
+            "date": "2026-12-08"
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 29,
+            "usage_date": "2026-12-09",
+            "active_devices": 34,
+            "app_starts": 56,
+            "sign_successes": 19,
+            "date": "2026-12-09"
+          },
+          {
+            "protect_failures": 4,
+            "protect_successes": 16,
+            "usage_date": "2026-12-10",
+            "active_devices": 22,
+            "app_starts": 38,
+            "sign_successes": 13,
+            "date": "2026-12-10"
+          }
+        ],
+        "version_breakdown_available": true,
+        "version_trend": [
+          {
+            "protect_failures": 1,
+            "protect_successes": 3,
+            "protect_starts": 4,
+            "usage_date": "2026-11-27",
+            "active_devices": 3,
+            "app_version": "1.11.0",
+            "app_starts": 9,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-11-27",
+            "active_devices": 1,
+            "app_version": "1.3.0",
+            "app_starts": 2,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-27",
+            "active_devices": 7,
+            "app_version": "1.4.0",
+            "app_starts": 192,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-27",
+            "active_devices": 1,
+            "app_version": "1.4.1",
+            "app_starts": 3,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-27",
+            "active_devices": 1,
+            "app_version": "1.4.3",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 1,
+            "protect_successes": 5,
+            "protect_starts": 6,
+            "usage_date": "2026-11-27",
+            "active_devices": 6,
+            "app_version": "1.5.0",
+            "app_starts": 8,
+            "sign_successes": 12,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-27",
+            "active_devices": 7,
+            "app_version": "1.7.0",
+            "app_starts": 157,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-27",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-28",
+            "active_devices": 1,
+            "app_version": "1.11.0",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-28",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 3,
+            "protect_starts": 3,
+            "usage_date": "2026-11-28",
+            "active_devices": 2,
+            "app_version": "1.3.0",
+            "app_starts": 4,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-11-28",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 4,
+            "protect_starts": 4,
+            "usage_date": "2026-11-28",
+            "active_devices": 2,
+            "app_version": "1.5.0",
+            "app_starts": 6,
+            "sign_successes": 13,
+            "sign_failures": 0,
+            "date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-11-29",
+            "active_devices": 1,
+            "app_version": "1.3.0",
+            "app_starts": 2,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-11-29",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 8,
+            "protect_starts": 8,
+            "usage_date": "2026-11-29",
+            "active_devices": 2,
+            "app_version": "1.5.0",
+            "app_starts": 1,
+            "sign_successes": 14,
+            "sign_failures": 0,
+            "date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 5,
+            "protect_starts": 5,
+            "usage_date": "2026-11-30",
+            "active_devices": 4,
+            "app_version": "1.11.0",
+            "app_starts": 5,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-11-30",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 4,
+            "protect_starts": 4,
+            "usage_date": "2026-11-30",
+            "active_devices": 2,
+            "app_version": "1.3.0",
+            "app_starts": 4,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 4,
+            "protect_starts": 4,
+            "usage_date": "2026-11-30",
+            "active_devices": 2,
+            "app_version": "1.4.1",
+            "app_starts": 5,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-11-30",
+            "active_devices": 1,
+            "app_version": "1.4.3",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 10,
+            "protect_starts": 10,
+            "usage_date": "2026-11-30",
+            "active_devices": 3,
+            "app_version": "1.5.0",
+            "app_starts": 4,
+            "sign_successes": 16,
+            "sign_failures": 0,
+            "date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 5,
+            "protect_starts": 5,
+            "usage_date": "2026-12-01",
+            "active_devices": 4,
+            "app_version": "1.11.0",
+            "app_starts": 7,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-01",
+            "active_devices": 1,
+            "app_version": "1.12.0",
+            "app_starts": 3,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-01",
+            "active_devices": 1,
+            "app_version": "1.3.0",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-01",
+            "active_devices": 4,
+            "app_version": "1.4.0",
+            "app_starts": 29,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 4,
+            "protect_starts": 4,
+            "usage_date": "2026-12-01",
+            "active_devices": 3,
+            "app_version": "1.5.0",
+            "app_starts": 5,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-01",
+            "active_devices": 6,
+            "app_version": "1.7.0",
+            "app_starts": 49,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-02",
+            "active_devices": 3,
+            "app_version": "1.11.0",
+            "app_starts": 3,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 9,
+            "protect_successes": 8,
+            "protect_starts": 17,
+            "usage_date": "2026-12-02",
+            "active_devices": 4,
+            "app_version": "1.12.0",
+            "app_starts": 6,
+            "sign_successes": 20,
+            "sign_failures": 0,
+            "date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 3,
+            "protect_starts": 3,
+            "usage_date": "2026-12-02",
+            "active_devices": 4,
+            "app_version": "1.5.0",
+            "app_starts": 8,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-02",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-03",
+            "active_devices": 4,
+            "app_version": "1.11.0",
+            "app_starts": 6,
+            "sign_successes": 3,
+            "sign_failures": 1,
+            "date": "2026-12-03",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 10,
+            "protect_starts": 10,
+            "usage_date": "2026-12-03",
+            "active_devices": 6,
+            "app_version": "1.12.0",
+            "app_starts": 15,
+            "sign_successes": 10,
+            "sign_failures": 0,
+            "date": "2026-12-03",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-03",
+            "active_devices": 1,
+            "app_version": "1.3.0",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-03",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 3,
+            "protect_starts": 3,
+            "usage_date": "2026-12-03",
+            "active_devices": 5,
+            "app_version": "1.5.0",
+            "app_starts": 5,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-04",
+            "active_devices": 3,
+            "app_version": "1.11.0",
+            "app_starts": 3,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-04",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 14,
+            "protect_starts": 14,
+            "usage_date": "2026-12-04",
+            "active_devices": 9,
+            "app_version": "1.12.0",
+            "app_starts": 24,
+            "sign_successes": 15,
+            "sign_failures": 0,
+            "date": "2026-12-04",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-04",
+            "active_devices": 2,
+            "app_version": "1.3.0",
+            "app_starts": 2,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-04",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-04",
+            "active_devices": 2,
+            "app_version": "1.5.0",
+            "app_starts": 2,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-05",
+            "active_devices": 1,
+            "app_version": "1.11.0",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-05",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 6,
+            "protect_starts": 6,
+            "usage_date": "2026-12-05",
+            "active_devices": 1,
+            "app_version": "1.12.0",
+            "app_starts": 3,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-05",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-05",
+            "active_devices": 1,
+            "app_version": "1.5.0",
+            "app_starts": 2,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-05",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 1,
+            "protect_successes": 7,
+            "protect_starts": 8,
+            "usage_date": "2026-12-06",
+            "active_devices": 2,
+            "app_version": "1.3.0",
+            "app_starts": 4,
+            "sign_successes": 7,
+            "sign_failures": 0,
+            "date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-06",
+            "active_devices": 1,
+            "app_version": "1.4.1",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-06",
+            "active_devices": 2,
+            "app_version": "1.5.0",
+            "app_starts": 2,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-07",
+            "active_devices": 1,
+            "app_version": "1.11.0",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 2,
+            "protect_successes": 5,
+            "protect_starts": 8,
+            "usage_date": "2026-12-07",
+            "active_devices": 6,
+            "app_version": "1.12.0",
+            "app_starts": 11,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 3,
+            "protect_successes": 5,
+            "protect_starts": 8,
+            "usage_date": "2026-12-07",
+            "active_devices": 5,
+            "app_version": "1.5.0",
+            "app_starts": 9,
+            "sign_successes": 5,
+            "sign_failures": 0,
+            "date": "2026-12-07",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-07",
+            "active_devices": 1,
+            "app_version": "1.8.4",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-08",
+            "active_devices": 1,
+            "app_version": "1.10.1",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-08",
+            "active_devices": 1,
+            "app_version": "1.11.0",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 20,
+            "protect_starts": 25,
+            "usage_date": "2026-12-08",
+            "active_devices": 11,
+            "app_version": "1.12.0",
+            "app_starts": 23,
+            "sign_successes": 22,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-08",
+            "active_devices": 1,
+            "app_version": "1.3.0",
+            "app_starts": 2,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-08",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 6,
+            "protect_starts": 6,
+            "usage_date": "2026-12-08",
+            "active_devices": 5,
+            "app_version": "1.5.0",
+            "app_starts": 7,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 11,
+            "protect_starts": 11,
+            "usage_date": "2026-12-09",
+            "active_devices": 8,
+            "app_version": "1.12.0",
+            "app_starts": 9,
+            "sign_successes": 8,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 6,
+            "protect_starts": 6,
+            "usage_date": "2026-12-09",
+            "active_devices": 4,
+            "app_version": "1.12.1",
+            "app_starts": 6,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-09",
+            "active_devices": 1,
+            "app_version": "1.4.0-alpha.1",
+            "app_starts": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-09",
+            "active_devices": 1,
+            "app_version": "1.4.1",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 9,
+            "protect_starts": 9,
+            "usage_date": "2026-12-09",
+            "active_devices": 1,
+            "app_version": "1.4.2",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-09",
+            "active_devices": 1,
+            "app_version": "1.5.0",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-09",
+            "active_devices": 20,
+            "app_version": "1.7.0",
+            "app_starts": 37,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 1,
+            "protect_successes": 3,
+            "protect_starts": 4,
+            "usage_date": "2026-12-10",
+            "active_devices": 6,
+            "app_version": "1.12.0",
+            "app_starts": 6,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-10",
+            "active_devices": 5,
+            "app_version": "1.12.1",
+            "app_starts": 9,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": false
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 2,
+            "protect_starts": 2,
+            "usage_date": "2026-12-10",
+            "active_devices": 2,
+            "app_version": "1.3.0",
+            "app_starts": 2,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-10",
+            "active_devices": 1,
+            "app_version": "1.4.2",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 1,
+            "protect_starts": 1,
+            "usage_date": "2026-12-10",
+            "active_devices": 1,
+            "app_version": "1.4.3",
+            "app_starts": 1,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 3,
+            "protect_successes": 7,
+            "protect_starts": 10,
+            "usage_date": "2026-12-10",
+            "active_devices": 6,
+            "app_version": "1.5.0",
+            "app_starts": 8,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "protect_failures": 0,
+            "protect_successes": 0,
+            "protect_starts": 0,
+            "usage_date": "2026-12-10",
+            "active_devices": 5,
+            "app_version": "1.7.0",
+            "app_starts": 11,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-10",
+            "release_version_match": false
+          }
+        ],
+        "failure_breakdown_available": true,
+        "failure_breakdown": [
+          {
+            "app_version": "1.11.0",
+            "count": 1,
+            "operation": "protect",
+            "stage": "prepare",
+            "usage_date": "2026-11-27",
+            "date": "2026-11-27",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.5.0",
+            "count": 1,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-11-27",
+            "date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "app_version": "1.12.0",
+            "count": 1,
+            "operation": "protect",
+            "stage": "dex_runtime",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.12.0",
+            "count": 8,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.11.0",
+            "count": 1,
+            "operation": "sign",
+            "stage": "execute",
+            "usage_date": "2026-12-03",
+            "date": "2026-12-03",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.12.0",
+            "count": 2,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-07",
+            "date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.5.0",
+            "count": 3,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-07",
+            "date": "2026-12-07",
+            "release_version_match": true
+          },
+          {
+            "app_version": "1.12.0",
+            "count": 5,
+            "operation": "task",
+            "stage": "unknown",
+            "usage_date": "2026-12-08",
+            "date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.12.0",
+            "count": 1,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "release_version_match": false
+          },
+          {
+            "app_version": "1.5.0",
+            "count": 3,
+            "operation": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "release_version_match": true
+          }
+        ],
+        "failure_reason_breakdown_available": true,
+        "failure_reason_breakdown": [
+          {
+            "code": "UNKNOWN",
+            "flow": "protect_with_sign",
+            "stage": "prepare",
+            "usage_date": "2026-11-27",
+            "date": "2026-11-27",
+            "classifier_version": 1,
+            "app_version": "1.11.0",
+            "count": 1,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "TOOL_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-11-27",
+            "date": "2026-11-27",
+            "classifier_version": 1,
+            "app_version": "1.4.1",
+            "count": 2,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_PROCESS_FAILED",
+            "flow": "protect_with_sign",
+            "stage": "manifest",
+            "usage_date": "2026-11-27",
+            "date": "2026-11-27",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 1,
+            "operation": "protect",
+            "release_version_match": true
+          },
+          {
+            "code": "UNKNOWN",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-11-28",
+            "date": "2026-11-28",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 2,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-11-30",
+            "date": "2026-11-30",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 1,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-01",
+            "date": "2026-12-01",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 3,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 2,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "TOOL_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 3,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "UNKNOWN",
+            "flow": "protect",
+            "stage": "dex_runtime",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 1,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "UNKNOWN",
+            "flow": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 8,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "UNKNOWN",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-02",
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 8,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-03",
+            "date": "2026-12-03",
+            "classifier_version": 1,
+            "app_version": "1.11.0",
+            "count": 1,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "TOOL_OUTPUT_ENCODING_INVALID",
+            "flow": "sign",
+            "stage": "execute",
+            "usage_date": "2026-12-03",
+            "date": "2026-12-03",
+            "classifier_version": 1,
+            "app_version": "1.11.0",
+            "count": 1,
+            "operation": "sign",
+            "release_version_match": false
+          },
+          {
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-04",
+            "date": "2026-12-04",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 1,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "APK_REPACK_FAILED",
+            "flow": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-07",
+            "date": "2026-12-07",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 2,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "TOOL_PROCESS_FAILED",
+            "flow": "protect_with_sign",
+            "stage": "manifest",
+            "usage_date": "2026-12-07",
+            "date": "2026-12-07",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 3,
+            "operation": "protect",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-08",
+            "date": "2026-12-08",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 2,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "UNKNOWN",
+            "flow": "protect_with_sign",
+            "stage": "unknown",
+            "usage_date": "2026-12-08",
+            "date": "2026-12-08",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 5,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-09",
+            "date": "2026-12-09",
+            "classifier_version": 1,
+            "app_version": "1.7.0",
+            "count": 1,
+            "operation": "certificate",
+            "release_version_match": false
+          },
+          {
+            "code": "APK_REPACK_FAILED",
+            "flow": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.12.0",
+            "count": 1,
+            "operation": "protect",
+            "release_version_match": false
+          },
+          {
+            "code": "KEYSTORE_FORMAT_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 6,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 6,
+            "operation": "certificate",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_PROCESS_FAILED",
+            "flow": "protect",
+            "stage": "manifest",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 1,
+            "operation": "protect",
+            "release_version_match": true
+          },
+          {
+            "code": "TOOL_PROCESS_FAILED",
+            "flow": "protect_with_sign",
+            "stage": "manifest",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.5.0",
+            "count": 2,
+            "operation": "protect",
+            "release_version_match": true
+          },
+          {
+            "code": "KEY_ALIAS_NOT_FOUND",
+            "flow": "certificate",
+            "stage": "execute",
+            "usage_date": "2026-12-10",
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "app_version": "1.7.0",
+            "count": 1,
+            "operation": "certificate",
+            "release_version_match": false
+          }
+        ],
+        "failure_classifier_coverage": [
+          {
+            "failure_count": 1,
+            "reporting_devices": 3,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 7,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.0",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.1",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.3",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 1,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 7,
+            "failure_classifier_version": 1,
+            "app_version": "1.7.0",
+            "date": "2026-11-27",
+            "usage_date": "2026-11-27",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-11-28",
+            "usage_date": "2026-11-28",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-11-28",
+            "usage_date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-11-28",
+            "usage_date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-11-28",
+            "usage_date": "2026-11-28",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-11-29",
+            "usage_date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-11-29",
+            "usage_date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-11-29",
+            "usage_date": "2026-11-29",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-11-30",
+            "usage_date": "2026-11-30",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-11-30",
+            "usage_date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.1",
+            "date": "2026-11-30",
+            "usage_date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.3",
+            "date": "2026-11-30",
+            "usage_date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 3,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-11-30",
+            "usage_date": "2026-11-30",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 3,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.7.0",
+            "date": "2026-12-01",
+            "usage_date": "2026-12-01",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 3,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-02",
+            "usage_date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 9,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-02",
+            "usage_date": "2026-12-02",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-02",
+            "usage_date": "2026-12-02",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 1,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-03",
+            "usage_date": "2026-12-03",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-03",
+            "usage_date": "2026-12-03",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-03",
+            "usage_date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-12-03",
+            "usage_date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 5,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-03",
+            "usage_date": "2026-12-03",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 3,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-04",
+            "usage_date": "2026-12-04",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 9,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-04",
+            "usage_date": "2026-12-04",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-04",
+            "usage_date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-12-04",
+            "usage_date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-04",
+            "usage_date": "2026-12-04",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-05",
+            "usage_date": "2026-12-05",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-05",
+            "usage_date": "2026-12-05",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-05",
+            "usage_date": "2026-12-05",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 1,
+            "reporting_devices": 2,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-06",
+            "usage_date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.1",
+            "date": "2026-12-06",
+            "usage_date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-06",
+            "usage_date": "2026-12-06",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-07",
+            "usage_date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 2,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-07",
+            "usage_date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 3,
+            "reporting_devices": 5,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-07",
+            "usage_date": "2026-12-07",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.8.4",
+            "date": "2026-12-07",
+            "usage_date": "2026-12-07",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.10.1",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.11.0",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 11,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 5,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-08",
+            "usage_date": "2026-12-08",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 8,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 4,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.1",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": null,
+            "app_version": "1.4.0-alpha.1",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.1",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.2",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 20,
+            "failure_classifier_version": 1,
+            "app_version": "1.7.0",
+            "date": "2026-12-09",
+            "usage_date": "2026-12-09",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 1,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.0",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 5,
+            "failure_classifier_version": 1,
+            "app_version": "1.12.1",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": false
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 2,
+            "failure_classifier_version": null,
+            "app_version": "1.3.0",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.2",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 1,
+            "failure_classifier_version": 1,
+            "app_version": "1.4.3",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 3,
+            "reporting_devices": 6,
+            "failure_classifier_version": 1,
+            "app_version": "1.5.0",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": true
+          },
+          {
+            "failure_count": 0,
+            "reporting_devices": 5,
+            "failure_classifier_version": 1,
+            "app_version": "1.7.0",
+            "date": "2026-12-10",
+            "usage_date": "2026-12-10",
+            "release_version_match": false
+          }
+        ],
+        "population_scope": "all_received_installations",
+        "source_attribution": "unverified_client_version"
+      },
+      "release_assets": [
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-16T12:01:21Z",
+          "name": "MocikaShield_1.0.0_linux_amd64.AppImage",
+          "download_count": 13,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-16T12:01:21Z",
+          "name": "MocikaShield_1.0.0_linux_amd64.deb",
+          "download_count": 6,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-16T12:01:21Z",
+          "name": "MocikaShield_1.0.0_macos_aarch64.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-16T12:01:21Z",
+          "name": "MocikaShield_1.0.0_macos_universal.dmg",
+          "download_count": 6,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.0.0",
+          "published_at": "2026-04-16T12:01:21Z",
+          "name": "MocikaShield_1.0.0_windows_x64_setup.exe",
+          "download_count": 15,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_linux_amd64.AppImage",
+          "download_count": 9,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_linux_amd64.deb",
+          "download_count": 8,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_linux_gnome_amd64.AppImage",
+          "download_count": 6,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_linux_gnome_amd64.deb",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_macos_arm64.dmg",
+          "download_count": 16,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_macos_swift_arm64.dmg",
+          "download_count": 19,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_macos_swift_universal.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_macos_universal.dmg",
+          "download_count": 10,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-04-24T12:53:01Z",
+          "name": "MocikaShield_1.1.0_windows_x64_setup.exe",
+          "download_count": 92,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0",
+          "published_at": "2026-07-09T10:10:05Z",
+          "name": "MocikaShield_1.2.0_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0",
+          "published_at": "2026-07-09T10:10:05Z",
+          "name": "MocikaShield_1.2.0_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0",
+          "published_at": "2026-07-09T10:10:05Z",
+          "name": "MocikaShield_1.2.0_macos_universal.dmg",
+          "download_count": 6,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0",
+          "published_at": "2026-07-09T10:10:05Z",
+          "name": "MocikaShield_1.2.0_windows_x64_setup.exe",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "MocikaShield_1.2.0-rc.1_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "MocikaShield_1.2.0-rc.1_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "MocikaShield_1.2.0-rc.1_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "MocikaShield_1.2.0-rc.1_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "mocika-shield-cli-1.2.0-rc.1-linux-x86_64.tar.gz",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "mocika-shield-cli-1.2.0-rc.1-macos-universal.tar.gz",
+          "download_count": 1,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.1",
+          "published_at": "2026-07-07T13:48:12Z",
+          "name": "mocika-shield-cli-1.2.0-rc.1-windows-x86_64.zip",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "MocikaShield_1.2.0-rc.2_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "MocikaShield_1.2.0-rc.2_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "MocikaShield_1.2.0-rc.2_macos_universal.dmg",
+          "download_count": 1,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "MocikaShield_1.2.0-rc.2_windows_x64_setup.exe",
+          "download_count": 2,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "mocika-shield-cli-1.2.0-rc.2-linux-x86_64.tar.gz",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "mocika-shield-cli-1.2.0-rc.2-macos-universal.tar.gz",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.2",
+          "published_at": "2026-07-08T12:14:00Z",
+          "name": "mocika-shield-cli-1.2.0-rc.2-windows-x86_64.zip",
+          "download_count": 1,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "MocikaShield_1.2.0-rc.3_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "MocikaShield_1.2.0-rc.3_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "MocikaShield_1.2.0-rc.3_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "MocikaShield_1.2.0-rc.3_windows_x64_setup.exe",
+          "download_count": 2,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "mocika-shield-cli-1.2.0-rc.3-linux-x86_64.tar.gz",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "mocika-shield-cli-1.2.0-rc.3-macos-universal.tar.gz",
+          "download_count": 1,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.3",
+          "published_at": "2026-07-09T07:14:40Z",
+          "name": "mocika-shield-cli-1.2.0-rc.3-windows-x86_64.zip",
+          "download_count": 2,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.0-rc.4",
+          "published_at": "2026-07-09T08:55:31Z",
+          "name": "MocikaShield_1.2.0-rc.4_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.4",
+          "published_at": "2026-07-09T08:55:31Z",
+          "name": "MocikaShield_1.2.0-rc.4_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.0-rc.4",
+          "published_at": "2026-07-09T08:55:31Z",
+          "name": "MocikaShield_1.2.0-rc.4_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.0-rc.4",
+          "published_at": "2026-07-09T08:55:31Z",
+          "name": "MocikaShield_1.2.0-rc.4_windows_x64_setup.exe",
+          "download_count": 2,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.1",
+          "published_at": "2026-07-09T12:03:28Z",
+          "name": "MocikaShield_1.2.1_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.1",
+          "published_at": "2026-07-09T12:03:28Z",
+          "name": "MocikaShield_1.2.1_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.1",
+          "published_at": "2026-07-09T12:03:28Z",
+          "name": "MocikaShield_1.2.1_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.1",
+          "published_at": "2026-07-09T12:03:28Z",
+          "name": "MocikaShield_1.2.1_windows_x64_setup.exe",
+          "download_count": 7,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.2",
+          "published_at": "2026-07-10T07:32:20Z",
+          "name": "MocikaShield_1.2.2_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.2",
+          "published_at": "2026-07-10T07:32:20Z",
+          "name": "MocikaShield_1.2.2_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.2",
+          "published_at": "2026-07-10T07:32:20Z",
+          "name": "MocikaShield_1.2.2_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.2",
+          "published_at": "2026-07-10T07:32:20Z",
+          "name": "MocikaShield_1.2.2_windows_x64_setup.exe",
+          "download_count": 7,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.3",
+          "published_at": "2026-07-10T10:22:03Z",
+          "name": "MocikaShield_1.2.3_linux_amd64.AppImage",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.3",
+          "published_at": "2026-07-10T10:22:03Z",
+          "name": "MocikaShield_1.2.3_linux_amd64.deb",
+          "download_count": 8,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.3",
+          "published_at": "2026-07-10T10:22:03Z",
+          "name": "MocikaShield_1.2.3_macos_universal.dmg",
+          "download_count": 15,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.3",
+          "published_at": "2026-07-10T10:22:03Z",
+          "name": "MocikaShield_1.2.3_windows_x64_setup.exe",
+          "download_count": 33,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.4",
+          "published_at": "2026-07-20T04:15:35Z",
+          "name": "MocikaShield_1.2.4_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.4",
+          "published_at": "2026-07-20T04:15:35Z",
+          "name": "MocikaShield_1.2.4_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.4",
+          "published_at": "2026-07-20T04:15:35Z",
+          "name": "MocikaShield_1.2.4_macos_universal.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.4",
+          "published_at": "2026-07-20T04:15:35Z",
+          "name": "MocikaShield_1.2.4_windows_x64_setup.exe",
+          "download_count": 29,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.5",
+          "published_at": "2026-07-23T06:12:59Z",
+          "name": "MocikaShield_1.2.5_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.5",
+          "published_at": "2026-07-23T06:12:59Z",
+          "name": "MocikaShield_1.2.5_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.5",
+          "published_at": "2026-07-23T06:12:59Z",
+          "name": "MocikaShield_1.2.5_macos_universal.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.5",
+          "published_at": "2026-07-23T06:12:59Z",
+          "name": "MocikaShield_1.2.5_windows_x64_setup.exe",
+          "download_count": 10,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.6",
+          "published_at": "2026-07-23T12:46:48Z",
+          "name": "MocikaShield_1.2.6_linux_amd64.AppImage",
+          "download_count": 7,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.6",
+          "published_at": "2026-07-23T12:46:48Z",
+          "name": "MocikaShield_1.2.6_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.6",
+          "published_at": "2026-07-23T12:46:48Z",
+          "name": "MocikaShield_1.2.6_macos_universal.dmg",
+          "download_count": 11,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.6",
+          "published_at": "2026-07-23T12:46:48Z",
+          "name": "MocikaShield_1.2.6_windows_x64_setup.exe",
+          "download_count": 39,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7",
+          "published_at": "2026-07-29T07:02:59Z",
+          "name": "MocikaShield_1.2.7_linux_amd64.AppImage",
+          "download_count": 5,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7",
+          "published_at": "2026-07-29T07:02:59Z",
+          "name": "MocikaShield_1.2.7_linux_amd64.deb",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7",
+          "published_at": "2026-07-29T07:02:59Z",
+          "name": "MocikaShield_1.2.7_macos_universal.dmg",
+          "download_count": 6,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7",
+          "published_at": "2026-07-29T07:02:59Z",
+          "name": "MocikaShield_1.2.7_windows_x64_setup.exe",
+          "download_count": 17,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7-rc.1",
+          "published_at": "2026-07-27T12:30:14Z",
+          "name": "MocikaShield_1.2.7-rc.1_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.1",
+          "published_at": "2026-07-27T12:30:14Z",
+          "name": "MocikaShield_1.2.7-rc.1_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.1",
+          "published_at": "2026-07-27T12:30:14Z",
+          "name": "MocikaShield_1.2.7-rc.1_macos_universal.dmg",
+          "download_count": 1,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7-rc.1",
+          "published_at": "2026-07-27T12:30:14Z",
+          "name": "MocikaShield_1.2.7-rc.1_windows_x64_setup.exe",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7-rc.2",
+          "published_at": "2026-07-28T03:02:52Z",
+          "name": "MocikaShield_1.2.7-rc.2_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.2",
+          "published_at": "2026-07-28T03:02:52Z",
+          "name": "MocikaShield_1.2.7-rc.2_linux_amd64.deb",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.2",
+          "published_at": "2026-07-28T03:02:52Z",
+          "name": "MocikaShield_1.2.7-rc.2_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7-rc.2",
+          "published_at": "2026-07-28T03:02:52Z",
+          "name": "MocikaShield_1.2.7-rc.2_windows_x64_setup.exe",
+          "download_count": 5,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7-rc.3",
+          "published_at": "2026-07-28T09:17:32Z",
+          "name": "MocikaShield_1.2.7-rc.3_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.3",
+          "published_at": "2026-07-28T09:17:32Z",
+          "name": "MocikaShield_1.2.7-rc.3_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.3",
+          "published_at": "2026-07-28T09:17:32Z",
+          "name": "MocikaShield_1.2.7-rc.3_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7-rc.3",
+          "published_at": "2026-07-28T09:17:32Z",
+          "name": "MocikaShield_1.2.7-rc.3_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7-rc.4",
+          "published_at": "2026-07-28T10:13:08Z",
+          "name": "MocikaShield_1.2.7-rc.4_linux_amd64.AppImage",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.4",
+          "published_at": "2026-07-28T10:13:08Z",
+          "name": "MocikaShield_1.2.7-rc.4_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.4",
+          "published_at": "2026-07-28T10:13:08Z",
+          "name": "MocikaShield_1.2.7-rc.4_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7-rc.4",
+          "published_at": "2026-07-28T10:13:08Z",
+          "name": "MocikaShield_1.2.7-rc.4_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.2.7-rc.5",
+          "published_at": "2026-07-28T14:13:22Z",
+          "name": "MocikaShield_1.2.7-rc.5_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.5",
+          "published_at": "2026-07-28T14:13:22Z",
+          "name": "MocikaShield_1.2.7-rc.5_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.2.7-rc.5",
+          "published_at": "2026-07-28T14:13:22Z",
+          "name": "MocikaShield_1.2.7-rc.5_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.2.7-rc.5",
+          "published_at": "2026-07-28T14:13:22Z",
+          "name": "MocikaShield_1.2.7-rc.5_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.3.0",
+          "published_at": "2026-07-30T02:27:06Z",
+          "name": "MocikaShield_1.3.0_linux_amd64.AppImage",
+          "download_count": 33,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0",
+          "published_at": "2026-07-30T02:27:06Z",
+          "name": "MocikaShield_1.3.0_linux_amd64.deb",
+          "download_count": 23,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0",
+          "published_at": "2026-07-30T02:27:06Z",
+          "name": "MocikaShield_1.3.0_macos_universal.dmg",
+          "download_count": 66,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.3.0",
+          "published_at": "2026-07-30T02:27:06Z",
+          "name": "MocikaShield_1.3.0_windows_x64_setup.exe",
+          "download_count": 215,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.3.0-alpha.1",
+          "published_at": "2026-07-29T10:45:24Z",
+          "name": "MocikaShield_1.3.0-alpha.1_linux_amd64.AppImage",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-alpha.1",
+          "published_at": "2026-07-29T10:45:24Z",
+          "name": "MocikaShield_1.3.0-alpha.1_linux_amd64.deb",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-alpha.1",
+          "published_at": "2026-07-29T10:45:24Z",
+          "name": "MocikaShield_1.3.0-alpha.1_macos_universal.dmg",
+          "download_count": 4,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.3.0-alpha.1",
+          "published_at": "2026-07-29T10:45:24Z",
+          "name": "MocikaShield_1.3.0-alpha.1_windows_x64_setup.exe",
+          "download_count": 5,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.3.0-alpha.2",
+          "published_at": "2026-07-29T12:31:52Z",
+          "name": "MocikaShield_1.3.0-alpha.2_linux_amd64.AppImage",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-alpha.2",
+          "published_at": "2026-07-29T12:31:52Z",
+          "name": "MocikaShield_1.3.0-alpha.2_linux_amd64.deb",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-alpha.2",
+          "published_at": "2026-07-29T12:31:52Z",
+          "name": "MocikaShield_1.3.0-alpha.2_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.3.0-alpha.2",
+          "published_at": "2026-07-29T12:31:52Z",
+          "name": "MocikaShield_1.3.0-alpha.2_windows_x64_setup.exe",
+          "download_count": 5,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.3.0-beta.1",
+          "published_at": "2026-07-29T13:11:33Z",
+          "name": "MocikaShield_1.3.0-beta.1_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-beta.1",
+          "published_at": "2026-07-29T13:11:33Z",
+          "name": "MocikaShield_1.3.0-beta.1_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-beta.1",
+          "published_at": "2026-07-29T13:11:33Z",
+          "name": "MocikaShield_1.3.0-beta.1_macos_universal.dmg",
+          "download_count": 4,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.3.0-beta.1",
+          "published_at": "2026-07-29T13:11:33Z",
+          "name": "MocikaShield_1.3.0-beta.1_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.3.0-rc.1",
+          "published_at": "2026-07-29T14:04:37Z",
+          "name": "MocikaShield_1.3.0-rc.1_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-rc.1",
+          "published_at": "2026-07-29T14:04:37Z",
+          "name": "MocikaShield_1.3.0-rc.1_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.3.0-rc.1",
+          "published_at": "2026-07-29T14:04:37Z",
+          "name": "MocikaShield_1.3.0-rc.1_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.3.0-rc.1",
+          "published_at": "2026-07-29T14:04:37Z",
+          "name": "MocikaShield_1.3.0-rc.1_windows_x64_setup.exe",
+          "download_count": 3,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0",
+          "published_at": "2026-09-18T07:53:31Z",
+          "name": "MocikaShield_1.4.0_linux_amd64.AppImage",
+          "download_count": 59,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0",
+          "published_at": "2026-09-18T07:53:31Z",
+          "name": "MocikaShield_1.4.0_linux_amd64.deb",
+          "download_count": 78,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0",
+          "published_at": "2026-09-18T07:53:31Z",
+          "name": "MocikaShield_1.4.0_macos_universal.dmg",
+          "download_count": 77,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0",
+          "published_at": "2026-09-18T07:53:31Z",
+          "name": "MocikaShield_1.4.0_windows_x64_setup.exe",
+          "download_count": 132,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-alpha.1",
+          "published_at": "2026-07-31T11:21:37Z",
+          "name": "MocikaShield_1.4.0-alpha.1_linux_amd64.AppImage",
+          "download_count": 42,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-alpha.1",
+          "published_at": "2026-07-31T11:21:37Z",
+          "name": "MocikaShield_1.4.0-alpha.1_linux_amd64.deb",
+          "download_count": 39,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-alpha.1",
+          "published_at": "2026-07-31T11:21:37Z",
+          "name": "MocikaShield_1.4.0-alpha.1_macos_universal.dmg",
+          "download_count": 38,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-alpha.1",
+          "published_at": "2026-07-31T11:21:37Z",
+          "name": "MocikaShield_1.4.0-alpha.1_windows_x64_setup.exe",
+          "download_count": 50,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-alpha.2",
+          "published_at": "2026-09-01T07:36:09Z",
+          "name": "MocikaShield_1.4.0-alpha.2_linux_amd64.AppImage",
+          "download_count": 6,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-alpha.2",
+          "published_at": "2026-09-01T07:36:09Z",
+          "name": "MocikaShield_1.4.0-alpha.2_linux_amd64.deb",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-alpha.2",
+          "published_at": "2026-09-01T07:36:09Z",
+          "name": "MocikaShield_1.4.0-alpha.2_macos_universal.dmg",
+          "download_count": 5,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-alpha.2",
+          "published_at": "2026-09-01T07:36:09Z",
+          "name": "MocikaShield_1.4.0-alpha.2_windows_x64_setup.exe",
+          "download_count": 9,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.1",
+          "published_at": "2026-09-02T07:10:37Z",
+          "name": "MocikaShield_1.4.0-beta.1_linux_amd64.AppImage",
+          "download_count": 28,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.1",
+          "published_at": "2026-09-02T07:10:37Z",
+          "name": "MocikaShield_1.4.0-beta.1_linux_amd64.deb",
+          "download_count": 25,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.1",
+          "published_at": "2026-09-02T07:10:37Z",
+          "name": "MocikaShield_1.4.0-beta.1_macos_universal.dmg",
+          "download_count": 31,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.1",
+          "published_at": "2026-09-02T07:10:37Z",
+          "name": "MocikaShield_1.4.0-beta.1_windows_x64_setup.exe",
+          "download_count": 30,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.2",
+          "published_at": "2026-09-11T07:34:18Z",
+          "name": "MocikaShield_1.4.0-beta.2_linux_amd64.AppImage",
+          "download_count": 14,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.2",
+          "published_at": "2026-09-11T07:34:18Z",
+          "name": "MocikaShield_1.4.0-beta.2_linux_amd64.deb",
+          "download_count": 15,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.2",
+          "published_at": "2026-09-11T07:34:18Z",
+          "name": "MocikaShield_1.4.0-beta.2_macos_universal.dmg",
+          "download_count": 15,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.2",
+          "published_at": "2026-09-11T07:34:18Z",
+          "name": "MocikaShield_1.4.0-beta.2_windows_x64_setup.exe",
+          "download_count": 21,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.3",
+          "published_at": "2026-09-16T07:18:58Z",
+          "name": "MocikaShield_1.4.0-beta.3_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.3",
+          "published_at": "2026-09-16T07:18:58Z",
+          "name": "MocikaShield_1.4.0-beta.3_linux_amd64.deb",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.3",
+          "published_at": "2026-09-16T07:18:58Z",
+          "name": "MocikaShield_1.4.0-beta.3_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.3",
+          "published_at": "2026-09-16T07:18:58Z",
+          "name": "MocikaShield_1.4.0-beta.3_windows_x64_setup.exe",
+          "download_count": 5,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.4",
+          "published_at": "2026-09-16T08:12:19Z",
+          "name": "MocikaShield_1.4.0-beta.4_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.4",
+          "published_at": "2026-09-16T08:12:19Z",
+          "name": "MocikaShield_1.4.0-beta.4_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.4",
+          "published_at": "2026-09-16T08:12:19Z",
+          "name": "MocikaShield_1.4.0-beta.4_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.4",
+          "published_at": "2026-09-16T08:12:19Z",
+          "name": "MocikaShield_1.4.0-beta.4_windows_x64_setup.exe",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.5",
+          "published_at": "2026-09-16T09:48:33Z",
+          "name": "MocikaShield_1.4.0-beta.5_linux_amd64.AppImage",
+          "download_count": 6,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.5",
+          "published_at": "2026-09-16T09:48:33Z",
+          "name": "MocikaShield_1.4.0-beta.5_linux_amd64.deb",
+          "download_count": 7,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.5",
+          "published_at": "2026-09-16T09:48:33Z",
+          "name": "MocikaShield_1.4.0-beta.5_macos_universal.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.5",
+          "published_at": "2026-09-16T09:48:33Z",
+          "name": "MocikaShield_1.4.0-beta.5_windows_x64_setup.exe",
+          "download_count": 12,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.0-beta.6",
+          "published_at": "2026-09-18T07:10:58Z",
+          "name": "MocikaShield_1.4.0-beta.6_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.6",
+          "published_at": "2026-09-18T07:10:58Z",
+          "name": "MocikaShield_1.4.0-beta.6_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.0-beta.6",
+          "published_at": "2026-09-18T07:10:58Z",
+          "name": "MocikaShield_1.4.0-beta.6_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.0-beta.6",
+          "published_at": "2026-09-18T07:10:58Z",
+          "name": "MocikaShield_1.4.0-beta.6_windows_x64_setup.exe",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.1",
+          "published_at": "2026-10-08T01:51:28Z",
+          "name": "MocikaShield_1.4.1_linux_amd64.AppImage",
+          "download_count": 15,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.1",
+          "published_at": "2026-10-08T01:51:28Z",
+          "name": "MocikaShield_1.4.1_linux_amd64.deb",
+          "download_count": 18,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.1",
+          "published_at": "2026-10-08T01:51:28Z",
+          "name": "MocikaShield_1.4.1_macos_universal.dmg",
+          "download_count": 47,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.1",
+          "published_at": "2026-10-08T01:51:28Z",
+          "name": "MocikaShield_1.4.1_windows_x64_setup.exe",
+          "download_count": 119,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.2",
+          "published_at": "2026-10-26T05:37:27Z",
+          "name": "MocikaShield_1.4.2_linux_amd64.AppImage",
+          "download_count": 7,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2",
+          "published_at": "2026-10-26T05:37:27Z",
+          "name": "MocikaShield_1.4.2_linux_amd64.deb",
+          "download_count": 10,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2",
+          "published_at": "2026-10-26T05:37:27Z",
+          "name": "MocikaShield_1.4.2_macos_universal.dmg",
+          "download_count": 18,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.2",
+          "published_at": "2026-10-26T05:37:27Z",
+          "name": "MocikaShield_1.4.2_windows_x64_setup.exe",
+          "download_count": 50,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.2-rc.1",
+          "published_at": "2026-10-12T03:22:41Z",
+          "name": "MocikaShield_1.4.2-rc.1_linux_amd64.AppImage",
+          "download_count": 7,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.1",
+          "published_at": "2026-10-12T03:22:41Z",
+          "name": "MocikaShield_1.4.2-rc.1_linux_amd64.deb",
+          "download_count": 6,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.1",
+          "published_at": "2026-10-12T03:22:41Z",
+          "name": "MocikaShield_1.4.2-rc.1_macos_universal.dmg",
+          "download_count": 5,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.2-rc.1",
+          "published_at": "2026-10-12T03:22:41Z",
+          "name": "MocikaShield_1.4.2-rc.1_windows_x64_setup.exe",
+          "download_count": 7,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.2-rc.2",
+          "published_at": "2026-10-13T04:16:05Z",
+          "name": "MocikaShield_1.4.2-rc.2_linux_amd64.AppImage",
+          "download_count": 29,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.2",
+          "published_at": "2026-10-13T04:16:05Z",
+          "name": "MocikaShield_1.4.2-rc.2_linux_amd64.deb",
+          "download_count": 26,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.2",
+          "published_at": "2026-10-13T04:16:05Z",
+          "name": "MocikaShield_1.4.2-rc.2_macos_universal.dmg",
+          "download_count": 28,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.2-rc.2",
+          "published_at": "2026-10-13T04:16:05Z",
+          "name": "MocikaShield_1.4.2-rc.2_windows_x64_setup.exe",
+          "download_count": 28,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.2-rc.3",
+          "published_at": "2026-10-23T04:18:58Z",
+          "name": "MocikaShield_1.4.2-rc.3_linux_amd64.AppImage",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.3",
+          "published_at": "2026-10-23T04:18:58Z",
+          "name": "MocikaShield_1.4.2-rc.3_linux_amd64.deb",
+          "download_count": 3,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.3",
+          "published_at": "2026-10-23T04:18:58Z",
+          "name": "MocikaShield_1.4.2-rc.3_macos_universal.dmg",
+          "download_count": 2,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.2-rc.3",
+          "published_at": "2026-10-23T04:18:58Z",
+          "name": "MocikaShield_1.4.2-rc.3_windows_x64_setup.exe",
+          "download_count": 6,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.2-rc.4",
+          "published_at": "2026-10-23T10:35:42Z",
+          "name": "MocikaShield_1.4.2-rc.4_linux_amd64.AppImage",
+          "download_count": 8,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.4",
+          "published_at": "2026-10-23T10:35:42Z",
+          "name": "MocikaShield_1.4.2-rc.4_linux_amd64.deb",
+          "download_count": 5,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.2-rc.4",
+          "published_at": "2026-10-23T10:35:42Z",
+          "name": "MocikaShield_1.4.2-rc.4_macos_universal.dmg",
+          "download_count": 8,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.2-rc.4",
+          "published_at": "2026-10-23T10:35:42Z",
+          "name": "MocikaShield_1.4.2-rc.4_windows_x64_setup.exe",
+          "download_count": 9,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.4.3",
+          "published_at": "2026-10-29T06:07:37Z",
+          "name": "MocikaShield_1.4.3_linux_amd64.AppImage",
+          "download_count": 42,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.3",
+          "published_at": "2026-10-29T06:07:37Z",
+          "name": "MocikaShield_1.4.3_linux_amd64.deb",
+          "download_count": 49,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.4.3",
+          "published_at": "2026-10-29T06:07:37Z",
+          "name": "MocikaShield_1.4.3_macos_universal.dmg",
+          "download_count": 74,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.4.3",
+          "published_at": "2026-10-29T06:07:37Z",
+          "name": "MocikaShield_1.4.3_windows_x64_setup.exe",
+          "download_count": 130,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.5.0",
+          "published_at": "2026-11-12T12:49:06Z",
+          "name": "MocikaShield_1.5.0_linux_amd64.AppImage",
+          "download_count": 88,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0",
+          "published_at": "2026-11-12T12:49:06Z",
+          "name": "MocikaShield_1.5.0_linux_amd64.deb",
+          "download_count": 118,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0",
+          "published_at": "2026-11-12T12:49:06Z",
+          "name": "MocikaShield_1.5.0_macos_universal.dmg",
+          "download_count": 132,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.5.0",
+          "published_at": "2026-11-12T12:49:06Z",
+          "name": "MocikaShield_1.5.0_windows_x64_setup.exe",
+          "download_count": 198,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.5.0-beta.1",
+          "published_at": "2026-11-11T12:19:04Z",
+          "name": "MocikaShield_1.5.0-beta.1_linux_amd64.AppImage",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.1",
+          "published_at": "2026-11-11T12:19:04Z",
+          "name": "MocikaShield_1.5.0-beta.1_linux_amd64.deb",
+          "download_count": 4,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.1",
+          "published_at": "2026-11-11T12:19:04Z",
+          "name": "MocikaShield_1.5.0-beta.1_macos_universal.dmg",
+          "download_count": 5,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.5.0-beta.1",
+          "published_at": "2026-11-11T12:19:04Z",
+          "name": "MocikaShield_1.5.0-beta.1_windows_x64_setup.exe",
+          "download_count": 4,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.5.0-beta.2",
+          "published_at": "2026-11-12T04:34:20Z",
+          "name": "MocikaShield_1.5.0-beta.2_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.2",
+          "published_at": "2026-11-12T04:34:20Z",
+          "name": "MocikaShield_1.5.0-beta.2_linux_amd64.deb",
+          "download_count": 1,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.2",
+          "published_at": "2026-11-12T04:34:20Z",
+          "name": "MocikaShield_1.5.0-beta.2_macos_universal.dmg",
+          "download_count": 4,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.5.0-beta.2",
+          "published_at": "2026-11-12T04:34:20Z",
+          "name": "MocikaShield_1.5.0-beta.2_windows_x64_setup.exe",
+          "download_count": 2,
+          "platform": "Windows"
+        },
+        {
+          "tag": "v1.5.0-beta.3",
+          "published_at": "2026-11-12T07:43:58Z",
+          "name": "MocikaShield_1.5.0-beta.3_linux_amd64.AppImage",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.3",
+          "published_at": "2026-11-12T07:43:58Z",
+          "name": "MocikaShield_1.5.0-beta.3_linux_amd64.deb",
+          "download_count": 2,
+          "platform": "Linux"
+        },
+        {
+          "tag": "v1.5.0-beta.3",
+          "published_at": "2026-11-12T07:43:58Z",
+          "name": "MocikaShield_1.5.0-beta.3_macos_universal.dmg",
+          "download_count": 3,
+          "platform": "macOS"
+        },
+        {
+          "tag": "v1.5.0-beta.3",
+          "published_at": "2026-11-12T07:43:58Z",
+          "name": "MocikaShield_1.5.0-beta.3_windows_x64_setup.exe",
+          "download_count": 2,
+          "platform": "Windows"
+        }
+      ],
+      "release_assets_available": true,
+      "totals": {
+        "downloads": 3087,
+        "platform_downloads": {
+          "Windows": 1340,
+          "macOS": 735,
+          "Linux": 1012,
+          "其他": 0
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-10T14:54:35.693196Z"
+  "updated_at": "2026-12-11T15:54:51.644855Z"
 }
